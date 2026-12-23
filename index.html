@@ -7,94 +7,123 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<!-- CONTROLE DE IDIOMA EM CSS PURO -->
+<input type="radio" name="lang" id="lang-pt" class="lang-toggle" checked>
+<input type="radio" name="lang" id="lang-en" class="lang-toggle">
+
+<!-- BARRA SUPERIOR DE AÇÕES -->
+<header class="top-bar">
+    <div class="top-bar-actions">
+        <div class="lang-switcher" role="group" aria-label="Selecionar idioma">
+            <label for="lang-pt" class="btn-lang">PT</label>
+            <label for="lang-en" class="btn-lang">EN</label>
+        </div>
+
+        <button type="button" class="btn-print" onclick="window.print()">
+            <span class="pt">Imprimir / PDF</span>
+            <span class="en">Print / PDF</span>
+        </button>
+    </div>
+</header>
+
 <div class="resume">
     <!-- BARRA LATERAL -->
     <aside class="sidebar">
         <div class="profile">
             <img src="foto.jpeg" alt="Foto de Kawan Sousa Dias" class="avatar">
             <h1>KAWAN SOUSA DIAS</h1>
-            <p class="role">Desenvolvedor  &amp; Pesquisador</p>
+            <p class="role">
+                <span class="pt">Desenvolvedor Full Stack &amp; Pesquisador</span>
+                <span class="en">Full Stack Developer &amp; Researcher</span>
+            </p>
         </div>
 
         <section class="side-section">
-            <h2>CONTATO</h2>
+            <h2>
+                <span class="pt">CONTATO</span>
+                <span class="en">CONTACT</span>
+            </h2>
             <ul class="contact-list">
-                <li>Picos, Piauí — Brasil</li>
+                <li>
+                    <span class="pt">Picos, Piauí — Brasil</span>
+                    <span class="en">Picos, Piauí — Brazil</span>
+                </li>
                 <li><a href="mailto:kawan323dias@outlook.com.br">kawan323dias@outlook.com.br</a></li>
                 <li>(99) 98546-5250</li>
             </ul>
         </section>
 
         <section class="side-section">
-            <h2>PORTFÓLIO &amp; LINKS</h2>
+            <h2>
+                <span class="pt">PORTFÓLIO &amp; LINKS</span>
+                <span class="en">PORTFOLIO &amp; LINKS</span>
+            </h2>
             <ul class="links-list">
-
                 <li><a href="https://github.com/DeadFall323" target="_blank" rel="noopener">GitHub</a></li>
                 <li><a href="https://www.linkedin.com/in/kawan-sousa-dias-22917b273/" target="_blank" rel="noopener">LinkedIn</a></li>
-                <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/2909440316547459" target="_blank" rel="noopener">Currículo Lattes</a></li>
-                <li><a href="https://sketchfab.com/kawanevilgenius321" target="_blank" rel="noopener">Sketchfab</a></li>
+                <li>
+                    <a href="https://busca-cv-lattes.cnpq.br/curriculo/2909440316547459" target="_blank" rel="noopener">
+                        <span class="pt">Currículo Lattes</span>
+                        <span class="en">Lattes CV</span>
+                    </a>
+                </li>
             </ul>
         </section>
 
         <section class="side-section">
-            <h2>HABILIDADES</h2>
+            <h2>
+                <span class="pt">HABILIDADES</span>
+                <span class="en">SKILLS</span>
+            </h2>
             <ul class="skills-list">
                 <li>
                     <span>Python (Django, Flask, Streamlit)</span>
-                    <div class="bar">
-                        <div class="fill" style="width: 90%;"></div>
-                    </div>
+                    <div class="bar"><div class="fill" style="width: 90%;"></div></div>
                 </li>
                 <li>
                     <span>JavaScript / TypeScript / Node.js</span>
-                    <div class="bar">
-                        <div class="fill" style="width: 85%;"></div>
-                    </div>
+                    <div class="bar"><div class="fill" style="width: 85%;"></div></div>
                 </li>
                 <li>
                     <span>HTML5, CSS3 &amp; Tailwind CSS</span>
-                    <div class="bar">
-                        <div class="fill" style="width: 85%;"></div>
-                    </div>
+                    <div class="bar"><div class="fill" style="width: 85%;"></div></div>
                 </li>
                 <li>
                     <span>PostgreSQL &amp; SQLite</span>
-                    <div class="bar">
-                        <div class="fill" style="width: 80%;"></div>
-                    </div>
+                    <div class="bar"><div class="fill" style="width: 80%;"></div></div>
                 </li>
                 <li>
-                    <span>C / C++ &amp; Estruturas de Dados</span>
-                    <div class="bar">
-                        <div class="fill" style="width: 75%;"></div>
-                    </div>
+                    <span class="pt">C / C++ &amp; Estruturas de Dados</span>
+                    <span class="en">C / C++ &amp; Data Structures</span>
+                    <div class="bar"><div class="fill" style="width: 75%;"></div></div>
                 </li>
                 <li>
-                    <span>Visão Computacional (OpenCV, YOLOv8)</span>
-                    <div class="bar">
-                        <div class="fill" style="width: 80%;"></div>
-                    </div>
+                    <span class="pt">Visão Computacional (OpenCV, YOLOv8)</span>
+                    <span class="en">Computer Vision (OpenCV, YOLOv8)</span>
+                    <div class="bar"><div class="fill" style="width: 80%;"></div></div>
                 </li>
                 <li>
                     <span>Docker, Linux &amp; Git</span>
-                    <div class="bar">
-                        <div class="fill" style="width: 80%;"></div>
-                    </div>
+                    <div class="bar"><div class="fill" style="width: 80%;"></div></div>
                 </li>
                 <li>
-                    <span>Arduino, ESP32 &amp; Impressão 3D</span>
-                    <div class="bar">
-                        <div class="fill" style="width: 85%;"></div>
-                    </div>
+                    <span class="pt">Arduino, ESP32 &amp; Impressão 3D</span>
+                    <span class="en">Arduino, ESP32 &amp; 3D Printing</span>
+                    <div class="bar"><div class="fill" style="width: 85%;"></div></div>
                 </li>
             </ul>
         </section>
 
         <section class="side-section">
-            <h2>IDIOMAS</h2>
+            <h2>
+                <span class="pt">IDIOMAS</span>
+                <span class="en">LANGUAGES</span>
+            </h2>
             <div class="languages">
-                <span class="badge">PT — Nativo</span>
-                <span class="badge">EN — Leitura Técnica e Conversação</span>
+                <span class="badge pt">PT — Nativo</span>
+                <span class="badge pt">EN — Leitura Técnica e Conversação</span>
+                <span class="badge en">Portuguese — Native</span>
+                <span class="badge en">English — Technical Reading &amp; Speaking</span>
             </div>
         </section>
     </aside>
@@ -102,132 +131,280 @@
     <!-- CONTEÚDO PRINCIPAL -->
     <main class="content">
         <section class="main-section">
-            <h2>RESUMO</h2>
+            <h2>
+                <span class="pt">RESUMO</span>
+                <span class="en">SUMMARY</span>
+            </h2>
             <p>
-                Estudante de <strong>Sistemas de Informação</strong> na Universidade Federal do Piauí (UFPI),
-                Campus Picos. Já trabalhei com sistemas web hospedados localmente,
-                proporcionando maior confiabilidade e reduzindo os custos de hospedagem
-                para os clientes.
+                <span class="pt">
+                    Estudante de <strong>Sistemas de Informação</strong> na Universidade Federal do Piauí (UFPI),
+                    Campus Picos. Já trabalhei com sistemas web hospedados localmente,
+                    proporcionando maior confiabilidade e reduzindo os custos de hospedagem
+                    para os clientes.
+                </span>
+                <span class="en">
+                    <strong>Information Systems</strong> undergraduate student at the Federal University of Piauí (UFPI),
+                    Picos Campus. Experienced in developing locally hosted web systems,
+                    delivering higher reliability and reducing hosting costs for clients.
+                </span>
             </p>
 
             <p>
-                Sou fundador do <strong>Multiverso Maker</strong>, um projeto pessoal
-                no qual desenvolvia modelos e imprimia objetos utilizando uma impressora 3D.
-                Devido às demandas da graduação, decidi colocar o projeto
-                temporariamente em <em>stand-by</em>; ainda assim, a experiência me ajudou imensamente a
-                entender como funciona a manufatura aditiva e, principalmente, a manutenção de impressoras 3D.
+                <span class="pt">
+                    Sou fundador do <strong>Multiverso Maker</strong>, um projeto pessoal
+                    no qual desenvolvia modelos e imprimia objetos utilizando uma impressora 3D.
+                    Devido às demandas da graduação, decidi colocar o projeto
+                    temporariamente em <em>stand-by</em>; ainda assim, a experiência me ajudou imensamente a
+                    entender como funciona a manufatura aditiva e, principalmente, a manutenção de impressoras 3D.
+                </span>
+                <span class="en">
+                    Founder of <strong>Multiverso Maker</strong>, a personal venture focused on
+                    3D modeling and printing custom objects. Due to academic demands, the project
+                    is currently on hold; however, the experience gave me deep practical knowledge
+                    of additive manufacturing and 3D printer maintenance.
+                </span>
             </p>
         </section>
 
         <section class="main-section">
-            <h2>EXPERIÊNCIA &amp; ATUAÇÃO</h2>
+            <h2>
+                <span class="pt">EXPERIÊNCIA &amp; ATUAÇÃO</span>
+                <span class="en">EXPERIENCE</span>
+            </h2>
 
             <article class="item">
                 <div class="item-header">
-                    <h3>Pesquisador de Iniciação Científica (PIBIC)</h3>
-                    <span class="date">2025 — Atual</span>
+                    <h3>
+                        <span class="pt">Pesquisador de Iniciação Científica (PIBIC)</span>
+                        <span class="en">Undergraduate Research Fellow (PIBIC)</span>
+                    </h3>
+                    <span class="date">
+                        <span class="pt">2025 — Atual</span>
+                        <span class="en">2025 — Present</span>
+                    </span>
                 </div>
-                <p class="subtitle">Universidade Federal do Piauí (UFPI) — Picos, PI</p>
+                <p class="subtitle">
+                    <span class="pt">Universidade Federal do Piauí (UFPI) — Picos, PI</span>
+                    <span class="en">Federal University of Piauí (UFPI) — Picos, PI</span>
+                </p>
                 <ul>
                     <li>
-                        Desenvolvimento de plataforma automatizada de captura e varredura de lâminas de microscópio com
-                        OpenCV, Python, Arduino, motores de passo NEMA 17 e dispositivos ESP32.
+                        <span class="pt">
+                            Desenvolvimento de plataforma automatizada de captura e varredura de lâminas de microscópio com
+                            OpenCV, Python, Arduino, motores de passo NEMA 17 e dispositivos ESP32.
+                        </span>
+                        <span class="en">
+                            Development of an automated microscope slide capture and scanning platform using
+                            OpenCV, Python, Arduino, NEMA 17 stepper motors, and ESP32 microcontrollers.
+                        </span>
                     </li>
                     <li>
-                        Construção do sistema web diagnóstico <strong>Leish Vision</strong> para detecção automatizada
-                        de Leishmaniose Visceral, integrado a uma plataforma robótica para digitalização automática de
-                        imagens de lâminas histológicas por meio de um microscópio óptico.
+                        <span class="pt">
+                            Construção do sistema web diagnóstico <strong>Leish Vision</strong> para detecção automatizada
+                            de Leishmaniose Visceral, integrado a uma plataforma robótica para digitalização automática de
+                            imagens de lâminas histológicas por meio de um microscópio óptico.
+                        </span>
+                        <span class="en">
+                            Development of the <strong>Leish Vision</strong> diagnostic web system for automated
+                            Visceral Leishmaniasis detection, integrated with a robotic platform for automated
+                            optical microscope digitization of histological slides.
+                        </span>
                     </li>
                 </ul>
             </article>
 
             <article class="item">
                 <div class="item-header">
-                    <h3>Estagiário</h3>
-                    <span class="date">Set 2025 — Atual</span>
+                    <h3>
+                        <span class="pt">Estagiário</span>
+                        <span class="en">Intern</span>
+                    </h3>
+                    <span class="date">
+                        <span class="pt">Set 2025 — Atual</span>
+                        <span class="en">Sep 2025 — Present</span>
+                    </span>
                 </div>
-                <p class="subtitle">2ª Serventia Extrajudicial de Registro de Imóveis, Registro de Títulos e Documentos
-                    e Civil de Picos-PI</p>
+                <p class="subtitle">
+                    <span class="pt">Cartório — Picos, PI</span>
+                    <span class="en">Notary Office — Picos, PI</span>
+                </p>
                 <ul>
                     <li>
-                        Apoio nas atividades cartorárias, validação de documentos e verificação de informações para
-                        auxílio nos registros, o que abriu portas para o desenvolvimento e a entrega de sistemas que
-                        agilizam o processo de registro e a manipulação dos dados.
+                        <span class="pt">
+                            Apoio nas atividades cartorárias, validação de documentos e verificação de informações para
+                            auxílio nos registros, o que abriu portas para o desenvolvimento e a entrega de sistemas que
+                            agilizam o processo de registro e a manipulação dos dados.
+                        </span>
+                        <span class="en">
+                            Support for notarial operations, document validation, and data verification to assist with
+                            official records, which led to the development and delivery of custom software systems that
+                            streamline registration and data management workflows.
+                        </span>
                     </li>
                 </ul>
             </article>
 
             <article class="item">
                 <div class="item-header">
-                    <h3>Fundador</h3>
+                    <h3>
+                        <span class="pt">Cofundador</span>
+                        <span class="en">Co-Founder</span>
+                    </h3>
                     <span class="date">2025 — 2026</span>
                 </div>
                 <p class="subtitle">Multiverso Maker 3D — Picos, PI</p>
                 <ul>
                     <li>
-                        Gestão de serviços de impressão 3D sob demanda, prototipagem em CAD (Fusion 360 e Blender) e
-                        desenvolvimento de calculadora web de custos de produção.
+                        <span class="pt">
+                            Gestão de serviços de impressão 3D sob demanda, prototipagem em CAD (Fusion 360 e Blender) e
+                            desenvolvimento de calculadora web de custos de produção.
+                        </span>
+                        <span class="en">
+                            Management of on-demand 3D printing services, CAD prototyping (Fusion 360 and Blender), and
+                            development of a web-based production cost calculator.
+                        </span>
                     </li>
                 </ul>
             </article>
         </section>
 
         <section class="main-section">
-            <h2>FORMAÇÃO ACADÊMICA</h2>
+            <h2>
+                <span class="pt">FORMAÇÃO ACADÊMICA</span>
+                <span class="en">EDUCATION</span>
+            </h2>
             <article class="item">
                 <div class="item-header">
-                    <h3>Bacharelado em Sistemas de Informação</h3>
-                    <span class="date">Em andamento</span>
+                    <h3>
+                        <span class="pt">Bacharelado em Sistemas de Informação</span>
+                        <span class="en">B.S. in Information Systems</span>
+                    </h3>
+                    <span class="date">
+                        <span class="pt">Em andamento</span>
+                        <span class="en">In progress</span>
+                    </span>
                 </div>
-                <p class="subtitle">Universidade Federal do Piauí (UFPI) — Campus Picos</p>
+                <p class="subtitle">
+                    <span class="pt">Universidade Federal do Piauí (UFPI) — Campus Picos</span>
+                    <span class="en">Federal University of Piauí (UFPI) — Picos Campus</span>
+                </p>
             </article>
         </section>
 
         <section class="main-section">
-            <h2>PROJETOS EM DESTAQUE</h2>
+            <h2>
+                <span class="pt">PROJETOS EM DESTAQUE</span>
+                <span class="en">FEATURED PROJECTS</span>
+            </h2>
             <ul class="clean-list">
                 <li>
-                    <strong>Multiverso Maker:</strong> Aplicação web para venda e gestão completa de um negócio 3D,
-                    permitindo o acompanhamento de vendas, gastos e materiais.
-                    <a href="https://multiversomaker3d.com.br/" target="_blank" rel="noopener">Acessar projeto</a>
+                    <span class="pt">
+                        <strong>Multiverso Maker:</strong> Aplicação web para venda e gestão completa de um negócio 3D,
+                        permitindo o acompanhamento de vendas, gastos e materiais.
+                        <a href="https://multiversomaker3d.com.br/" target="_blank" rel="noopener">Acessar projeto</a>
+                    </span>
+                    <span class="en">
+                        <strong>Multiverso Maker:</strong> Web application for sales and complete management of a 3D
+                        printing business, enabling tracking of sales, expenses, and materials.
+                        <a href="https://multiversomaker3d.com.br/" target="_blank" rel="noopener">View project</a>
+                    </span>
                 </li>
                 <li>
-                    <strong>CartorioDocs:</strong> Plataforma web offline-first em Django e Tailwind CSS para cartórios
-                    (módulos Civil, Imóveis e Títulos/Documentos), voltada ao armazenamento totalmente offline de
-                    imagens e em conformidade com o Provimento nº 213, de 20/02/2026 (disponível em:
-                    <a href="https://atos.cnj.jus.br/atos/detalhar/6734" target="_blank" rel="noopener">CNJ nº 213/2026</a>).
+                    <span class="pt">
+                        <strong>CartorioDocs:</strong> Plataforma web offline-first em Django e Tailwind CSS para cartórios
+                        (módulos Civil, Imóveis e Títulos/Documentos), voltada ao armazenamento totalmente offline de
+                        imagens e em conformidade com o Provimento nº 213, de 20/02/2026 (disponível em:
+                        <a href="https://atos.cnj.jus.br/atos/detalhar/6734" target="_blank" rel="noopener">CNJ nº 213/2026</a>).
+                    </span>
+                    <span class="en">
+                        <strong>CartorioDocs:</strong> Offline-first web platform built with Django and Tailwind CSS for
+                        notary offices (Civil, Real Estate, and Titles/Documents modules), designed for fully offline
+                        image storage in compliance with CNJ Provision No. 213 of Feb 20, 2026 (available at:
+                        <a href="https://atos.cnj.jus.br/atos/detalhar/6734" target="_blank" rel="noopener">CNJ No. 213/2026</a>).
+                    </span>
                 </li>
                 <li>
-                    <strong>Sistema Campil:</strong> Gestão local de associados e protocolos com importação de
-                    planilhas Excel, backups criptografados e exportação em TXT compatível com o Fisco.
+                    <span class="pt">
+                        <strong>Sistema Campil:</strong> Gestão local de associados e protocolos com importação de
+                        planilhas Excel, backups criptografados e exportação em TXT compatível com o Fisco.
+                    </span>
+                    <span class="en">
+                        <strong>Sistema Campil:</strong> Local associate and protocol management system featuring
+                        Excel spreadsheet import, encrypted backups, and tax-compliant TXT export.
+                    </span>
                 </li>
                 <li>
-                    <strong>Leish Vision:</strong> Plataforma web de auxílio ao diagnóstico de Leishmaniose Visceral
-                    integrada ao microscópio automatizado.
+                    <span class="pt">
+                        <strong>Leish Vision:</strong> Plataforma web de auxílio ao diagnóstico de Leishmaniose Visceral
+                        integrada ao microscópio automatizado.
+                    </span>
+                    <span class="en">
+                        <strong>Leish Vision:</strong> Web platform supporting Visceral Leishmaniasis diagnosis,
+                        integrated with the automated microscope.
+                    </span>
                 </li>
-
+                <li>
+                    <span class="pt">
+                        <strong>Infraestrutura Self-Hosted &amp; IA Local:</strong> Servidor Linux multi-GPU rodando Docker,
+                        PostgreSQL, Overleaf e pipelines offline com Ollama e llama.cpp.
+                    </span>
+                    <span class="en">
+                        <strong>Self-Hosted Infrastructure &amp; Local AI:</strong> Multi-GPU Linux server running Docker,
+                        PostgreSQL, Overleaf, and offline AI pipelines using Ollama and llama.cpp.
+                    </span>
+                </li>
             </ul>
         </section>
 
         <section class="main-section">
-            <h2>PRODUÇÃO CIENTÍFICA &amp; EVENTOS</h2>
+            <h2>
+                <span class="pt">PRODUÇÃO CIENTÍFICA &amp; EVENTOS</span>
+                <span class="en">PUBLICATIONS &amp; EVENTS</span>
+            </h2>
             <ul class="clean-list">
                 <li>
-                    Depósito de patente para dispositivo robótico modular de captura microscópica integrado à
-                    plataforma web diagnóstica.
-                </li>
-                <li>Artigo publicado no XIV SINFO e apresentação oral do projeto PIBIC (2026).</li>
-                <li>
-                    Artigo publicado na Revista de Sistemas de Computação (RSC), disponível em:
-                    <a href="https://revistarsc.com.br/ojs/index.php/rsc/article/download/124/108" target="_blank" rel="noopener">Publicação</a>.
-                </li>
-                <li>
-                    Coautoria de capítulo de livro sobre microprocessadores, Arduino, ESP32, Raspberry Pi e manufatura
-                    aditiva (2026).
+                    <span class="pt">
+                        Depósito de patente para dispositivo robótico modular de captura microscópica integrado à
+                        plataforma web diagnóstica.
+                    </span>
+                    <span class="en">
+                        Patent filing for a modular robotic microscope capture device integrated with a diagnostic
+                        web platform.
+                    </span>
                 </li>
                 <li>
-                    Minicurso de Robótica (XIV SINFO, 2025) e oficina de robótica, impressão 3D e hardware open-source
-                    (2026).
+                    <span class="pt">Artigo publicado no XIV SINFO e apresentação oral do projeto PIBIC (2026).</span>
+                    <span class="en">Paper published at XIV SINFO and oral presentation of the PIBIC research project (2026).</span>
+                </li>
+                <li>
+                    <span class="pt">
+                        Artigo publicado na Revista de Sistemas de Computação (RSC), disponível em:
+                        <a href="https://revistarsc.com.br/ojs/index.php/rsc/article/download/124/108" target="_blank" rel="noopener">Publicação</a>.
+                    </span>
+                    <span class="en">
+                        Paper published in Revista de Sistemas de Computação (RSC), available at:
+                        <a href="https://revistarsc.com.br/ojs/index.php/rsc/article/download/124/108" target="_blank" rel="noopener">Publication</a>.
+                    </span>
+                </li>
+                <li>
+                    <span class="pt">
+                        Coautoria de capítulo de livro sobre microprocessadores, Arduino, ESP32, Raspberry Pi e manufatura
+                        aditiva (2026).
+                    </span>
+                    <span class="en">
+                        Co-authored a book chapter on microprocessors, Arduino, ESP32, Raspberry Pi, and additive
+                        manufacturing (2026).
+                    </span>
+                </li>
+                <li>
+                    <span class="pt">
+                        Minicurso de Robótica (XIV SINFO, 2025) e oficina de robótica, impressão 3D e hardware open-source
+                        (2026).
+                    </span>
+                    <span class="en">
+                        Instructor for a Robotics minicourse (XIV SINFO, 2025) and a workshop on robotics, 3D printing,
+                        and open-source hardware (2026).
+                    </span>
                 </li>
             </ul>
         </section>
